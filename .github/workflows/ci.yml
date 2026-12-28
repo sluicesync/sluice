@@ -954,7 +954,7 @@ jobs:
       - name: check prerelease-triggers self-test
         run: bash scripts/check-prerelease-triggers-selftest.sh
 
-      - uses: golangci/golangci-lint-action@v9.3.0
+      - uses: golangci/golangci-lint-action@v10.0.0
         with:
           # @v8+ of the action natively requires golangci-lint v2 (the
           # major-version split happened in early 2026). Our
